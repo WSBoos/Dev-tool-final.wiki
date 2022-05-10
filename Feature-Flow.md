@@ -16,5 +16,5 @@
 
 ## UI flow
 ![HTJlig.png](https://sv1.picz.in.th/images/2022/05/10/HTJlig.png)
-![HTLSLE.png](https://sv1.picz.in.th/images/2022/05/10/HTLSLE.png)
+[![HTLqKz.png](https://sv1.picz.in.th/images/2022/05/10/HTLqKz.png)](https://www.picz.in.th/image/HTLqKz)
  
