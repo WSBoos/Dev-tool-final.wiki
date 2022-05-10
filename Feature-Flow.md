@@ -24,6 +24,9 @@ start -> ต้องการค้นหาหลักสูตรที่�
 เมื่อเข้ามาหน้าแรกจะพบกับหน้าระบบรับสมัครนักศึกษาระดับปริญญาโท และจะมีช่องให้เลือก/กรอกคำค้นหา เมื่อกดไปที่ช่อง ค้นหา 'คณะ' จะมี dropdown list ลงมา
 ให้สามารถเลือกตณะที่ต้องการค้นหาได้ เมื่อทำการเลือกเสร็จแล้ว ระบบจะแสดงหน้าเดิมที่มีผลการค้นหาที่ได้เลือกไว้
 
+# การวางแผนและแตก task
+https://trello.com/b/grQ3thgY/dev-tool-final
+
 # Acceptance Tests
 https://docs.google.com/spreadsheets/d/18CjI_lkFUaSbPT_La106Ht9xzNo2lS4eAsZ8-uyzdTw/edit?usp=sharing
  
