@@ -15,5 +15,6 @@
 โดยผู้ใช้จะสามารถเลือกว่าจะเลือก/กรอกคำค้นหาใด กี่คำค้นหาก็ได้ หรือจะไม่เลือกคำค้นหาเลยก็ได้
 
 ## UI flow
-![HTJZSt.png](https://sv1.picz.in.th/images/2022/05/10/HTJZSt.png)
+![HTJlig.png](https://sv1.picz.in.th/images/2022/05/10/HTJlig.png)
+![HTLSLE.png](https://sv1.picz.in.th/images/2022/05/10/HTLSLE.png)
  
